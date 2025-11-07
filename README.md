@@ -1,0 +1,2 @@
+# GeraStmQaEngineer
+Repositorio de pruebas 
